@@ -1,0 +1,6 @@
+.. _etiqueta1:
+
+Hola a todos
+============
+
+Esto es una especie d eprueba esotérica
